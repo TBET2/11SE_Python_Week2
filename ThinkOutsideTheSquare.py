@@ -12,6 +12,3 @@ for i in range(length):
         mid +=1
         count += 1
 
-
-
-## PROBLEM IS THAT THE BOTTOM LINE DOESN'T ISN'T FULL 
